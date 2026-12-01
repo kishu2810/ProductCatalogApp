@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- context.filesDir/photos — must match PHOTO_DIR in NativeCameraModule.kt -->
+    <files-path name="photos" path="photos/" />
+</paths>

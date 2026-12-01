@@ -1,0 +1,34 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+/release/
+
+# Signing / secrets (never commit)
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+secrets.properties
+google-services.json
+*.pem
+*.p12
+.env
+
+# IDE / OS / logs
+.idea/
+*.log
+captures/

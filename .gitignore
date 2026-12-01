@@ -1,0 +1,13 @@
+# Repository-wide ignores. Each project also has its own .gitignore.
+
+# macOS
+.DS_Store
+
+# Xcode user state and build products (ProductCatalogIOS has no .gitignore of its own)
+xcuserdata/
+*.xcuserstate
+DerivedData/
+ProductCatalogIOS/build/
+
+# Editors
+.vscode/
